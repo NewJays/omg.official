@@ -328,6 +328,7 @@ window.OHMYGASRANGE_SITE = {
       "status": "released",
       "statusLabel": "발매 완료",
       "releaseDate": "2026.01.15",
+      "sortDate": "2027.01.31",
       "genre": "댄스, 재즈",
       "trackCount": "4곡",
       "cover": "assets/images/albums/merry-cover.jpg",
